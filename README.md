@@ -26,4 +26,4 @@ npm install
 npm start
 
 Live Demo:
-https://cupb-student-chatbot.netlify.app/
+https://student-chatbot-one.vercel.app/
